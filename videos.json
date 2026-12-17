@@ -1,0 +1,104 @@
+[
+  {
+    "id": "v01",
+    "name": "Видео товара №01",
+    "file": "assets/video-01.mp4",
+    "poster": "assets/video-poster-01.webp"
+  },
+  {
+    "id": "v02",
+    "name": "Видео товара №02",
+    "file": "assets/video-02.mp4",
+    "poster": "assets/video-poster-02.webp"
+  },
+  {
+    "id": "v03",
+    "name": "Видео товара №03",
+    "file": "assets/video-03.mp4",
+    "poster": "assets/video-poster-03.webp"
+  },
+  {
+    "id": "v04",
+    "name": "Видео товара №04",
+    "file": "assets/video-04.mp4",
+    "poster": "assets/video-poster-04.webp"
+  },
+  {
+    "id": "v05",
+    "name": "Видео товара №05",
+    "file": "assets/video-05.mp4",
+    "poster": "assets/video-poster-05.webp"
+  },
+  {
+    "id": "v06",
+    "name": "Видео товара №06",
+    "file": "assets/video-06.mp4",
+    "poster": "assets/video-poster-06.webp"
+  },
+  {
+    "id": "v07",
+    "name": "Видео товара №07",
+    "file": "assets/video-07.mp4",
+    "poster": "assets/video-poster-07.webp"
+  },
+  {
+    "id": "v08",
+    "name": "Видео товара №08",
+    "file": "assets/video-08.mp4",
+    "poster": "assets/video-poster-08.webp"
+  },
+  {
+    "id": "v09",
+    "name": "Видео товара №09",
+    "file": "assets/video-09.mp4",
+    "poster": "assets/video-poster-09.webp"
+  },
+  {
+    "id": "v10",
+    "name": "Видео товара №10",
+    "file": "assets/video-10.mp4",
+    "poster": "assets/video-poster-10.webp"
+  },
+  {
+    "id": "v11",
+    "name": "Видео товара №11",
+    "file": "assets/video-11.mp4",
+    "poster": "assets/video-poster-11.webp"
+  },
+  {
+    "id": "v12",
+    "name": "Видео товара №12",
+    "file": "assets/video-12.mp4",
+    "poster": "assets/video-poster-12.webp"
+  },
+  {
+    "id": "v13",
+    "name": "Видео товара №13",
+    "file": "assets/video-13.mp4",
+    "poster": "assets/video-poster-13.webp"
+  },
+  {
+    "id": "v14",
+    "name": "Видео товара №14",
+    "file": "assets/video-14.mp4",
+    "poster": "assets/video-poster-14.webp"
+  },
+  {
+    "id": "v15",
+    "name": "Видео товара №15",
+    "file": "assets/video-15.mp4",
+    "poster": "assets/video-poster-15.webp"
+  },
+  {
+    "id": "v16",
+    "name": "Видео товара №16",
+    "file": "assets/video-16.mp4",
+    "poster": "assets/video-poster-16.webp"
+  },
+  {
+    "id": "v17",
+    "name": "Видео товара №17",
+    "file": "assets/video-17.mp4",
+    "poster": "assets/video-poster-17.webp"
+  }
+]
